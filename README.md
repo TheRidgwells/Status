@@ -15,18 +15,18 @@ Updated by GitHup whenever the status page is rebuilt (hourly, and when a status
 <!-- githup:start -->
 <!-- This table is written by GitHup (https://github.com/StuxGroup/GitHup); edits here are overwritten. -->
 
-**Partial outage** · [Live status page](https://status.ridgwell.family/)
+**All systems operational** · [Live status page](https://status.ridgwell.family/)
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| The Ridgwell Family | [The Ridgwell Family](https://the.ridgwell.family/) | **Down** | 88.88% | 99.08% | 99.67% | 679 ms |
-| The Ridgwell Family | [Leo JD Ridgwell](https://leo.ridgwell.family/) | **Down** | 88.88% | 99.08% | 99.67% | 804 ms |
-| The Ridgwell Family | [Elisia](https://elisia.ridgwell.family/) | **Down** | 88.88% | 99.08% | 99.67% | 688 ms |
-| The Ridgwell Family | [The Ridgwell Cats](https://cats.ridgwell.family/) | **Down** | 88.88% | 99.08% | 99.67% | 683 ms |
-| The Ridgwell Family | [The Ridgwell Archives](https://archives.ridgwell.network/) | **Down** | 88.88% | 99.08% | 99.83% | 798 ms |
-| The Ridgwell Family | [The Ridgwell Family Projects](https://projects.ridgwell.family/) | Up | 100.00% | 100.00% | 100.00% | 261 ms |
-| The Ridgwell Family | [Ridgwell Social](https://social.ridgwell.family/) | Up | 100.00% | 100.00% | 63.73% | 676 ms |
-| Shared | [Ridgwell Family Media](https://global.media.ridgwell.family/icon.png) | Up | 100.00% | 100.00% | 100.00% | 376 ms |
+| The Ridgwell Family | [The Ridgwell Family](https://the.ridgwell.family/) | Up | 92.30% | 99.06% | 99.67% | 645 ms |
+| The Ridgwell Family | [Leo JD Ridgwell](https://leo.ridgwell.family/) | Up | 92.30% | 99.06% | 99.67% | 724 ms |
+| The Ridgwell Family | [Elisia](https://elisia.ridgwell.family/) | Up | 92.30% | 99.06% | 99.67% | 632 ms |
+| The Ridgwell Family | [The Ridgwell Cats](https://cats.ridgwell.family/) | Up | 92.30% | 99.06% | 99.67% | 613 ms |
+| The Ridgwell Family | [The Ridgwell Archives](https://archives.ridgwell.network/) | Up | 92.30% | 99.06% | 99.83% | 736 ms |
+| The Ridgwell Family | [The Ridgwell Family Projects](https://projects.ridgwell.family/) | Up | 100.00% | 100.00% | 100.00% | 232 ms |
+| The Ridgwell Family | [Ridgwell Social](https://social.ridgwell.family/) | Up | 100.00% | 100.00% | 64.37% | 653 ms |
+| Shared | [Ridgwell Family Media](https://global.media.ridgwell.family/icon.png) | Up | 100.00% | 100.00% | 100.00% | 332 ms |
 <!-- githup:end -->
 
 ## What's monitored
