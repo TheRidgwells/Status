@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1797983227,
+ "updated": 1797983527,
  "name": "Ridgwell Status",
  "status": "up",
  "monitors": [
@@ -191,8 +191,8 @@
    "url": "https://projects.ridgwell.family/",
    "status": "up",
    "code": 200,
-   "ms": 181,
-   "checked_at": 1797983222,
+   "ms": 29,
+   "checked_at": 1797983522,
    "last_change": {
     "at": 1794076670,
     "from": null,
@@ -206,17 +206,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 261,
-    "7d": 257,
-    "30d": 256,
-    "90d": 274,
-    "all": 274
+    "24h": 253,
+    "7d": 256,
+    "30d": 255,
+    "90d": 273,
+    "all": 273
    },
    "totals": {
-    "checks": 1050,
-    "available": 1050,
-    "ms_sum": 287353,
-    "ms_n": 1050,
+    "checks": 1051,
+    "available": 1051,
+    "ms_sum": 287382,
+    "ms_n": 1051,
     "first": 1794076670
    },
    "incident": null
@@ -227,8 +227,8 @@
    "url": "https://social.ridgwell.family/",
    "status": "up",
    "code": 200,
-   "ms": 409,
-   "checked_at": 1797983222,
+   "ms": 352,
+   "checked_at": 1797983522,
    "last_change": {
     "at": 1795996556,
     "from": "down",
@@ -238,21 +238,21 @@
     "24h": 100.0,
     "7d": 100.0,
     "30d": 99.839,
-    "90d": 62.476,
-    "all": 62.476
+    "90d": 62.511,
+    "all": 62.511
    },
    "avg_ms": {
-    "24h": 611,
-    "7d": 619,
+    "24h": 601,
+    "7d": 618,
     "30d": 633,
     "90d": 628,
     "all": 628
    },
    "totals": {
-    "checks": 1050,
-    "available": 656,
-    "ms_sum": 412282,
-    "ms_n": 656,
+    "checks": 1051,
+    "available": 657,
+    "ms_sum": 412634,
+    "ms_n": 657,
     "first": 1794076670
    },
    "incident": null
@@ -263,8 +263,8 @@
    "url": "https://global.media.ridgwell.family/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 478,
-   "checked_at": 1797983222,
+   "ms": 328,
+   "checked_at": 1797983522,
    "last_change": {
     "at": 1793454415,
     "from": null,
@@ -278,17 +278,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 295,
+    "24h": 296,
     "7d": 342,
     "30d": 346,
     "90d": 377,
     "all": 377
    },
    "totals": {
-    "checks": 1262,
-    "available": 1262,
-    "ms_sum": 476179,
-    "ms_n": 1262,
+    "checks": 1263,
+    "available": 1263,
+    "ms_sum": 476507,
+    "ms_n": 1263,
     "first": 1793454415
    },
    "incident": null
@@ -296,7 +296,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 25,
-  "every": 3028
+  "checks": 26,
+  "every": 2918
  }
 }
