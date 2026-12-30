@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1798653251,
+ "updated": 1798658466,
  "name": "Ridgwell Status",
  "status": "up",
  "monitors": [
@@ -11,8 +11,8 @@
    "url": "https://the.ridgwell.family/",
    "status": "up",
    "code": 200,
-   "ms": 625,
-   "checked_at": 1798653249,
+   "ms": 855,
+   "checked_at": 1798658465,
    "last_change": {
     "at": 1798474662,
     "from": "down",
@@ -20,23 +20,23 @@
    },
    "uptime": {
     "24h": 100.0,
-    "7d": 99.476,
+    "7d": 99.479,
     "30d": 99.537,
-    "90d": 99.724,
-    "all": 99.724
+    "90d": 99.725,
+    "all": 99.725
    },
    "avg_ms": {
-    "24h": 728,
-    "7d": 743,
+    "24h": 733,
+    "7d": 744,
     "30d": 820,
     "90d": 795,
     "all": 795
    },
    "totals": {
-    "checks": 1454,
-    "available": 1450,
-    "ms_sum": 1153190,
-    "ms_n": 1450,
+    "checks": 1455,
+    "available": 1451,
+    "ms_sum": 1154045,
+    "ms_n": 1451,
     "first": 1793454415
    },
    "incident": null
@@ -47,8 +47,8 @@
    "url": "https://leo.ridgwell.family/",
    "status": "up",
    "code": 200,
-   "ms": 1607,
-   "checked_at": 1798653249,
+   "ms": 885,
+   "checked_at": 1798658465,
    "last_change": {
     "at": 1798583308,
     "from": "down",
@@ -56,23 +56,23 @@
    },
    "uptime": {
     "24h": 100.0,
-    "7d": 98.952,
-    "30d": 99.382,
+    "7d": 98.958,
+    "30d": 99.383,
     "90d": 99.656,
     "all": 99.656
    },
    "avg_ms": {
-    "24h": 771,
-    "7d": 779,
+    "24h": 776,
+    "7d": 780,
     "30d": 870,
     "90d": 849,
     "all": 849
    },
    "totals": {
-    "checks": 1454,
-    "available": 1449,
-    "ms_sum": 1230231,
-    "ms_n": 1449,
+    "checks": 1455,
+    "available": 1450,
+    "ms_sum": 1231116,
+    "ms_n": 1450,
     "first": 1793454415
    },
    "incident": null
@@ -83,8 +83,8 @@
    "url": "https://elisia.ridgwell.family/",
    "status": "up",
    "code": 200,
-   "ms": 744,
-   "checked_at": 1798653249,
+   "ms": 854,
+   "checked_at": 1798658465,
    "last_change": {
     "at": 1798474662,
     "from": "down",
@@ -92,23 +92,23 @@
    },
    "uptime": {
     "24h": 100.0,
-    "7d": 99.476,
+    "7d": 99.479,
     "30d": 99.537,
     "90d": 99.587,
     "all": 99.587
    },
    "avg_ms": {
-    "24h": 682,
-    "7d": 755,
+    "24h": 688,
+    "7d": 756,
     "30d": 816,
     "90d": 1198,
     "all": 1198
    },
    "totals": {
-    "checks": 1454,
-    "available": 1448,
-    "ms_sum": 1734381,
-    "ms_n": 1448,
+    "checks": 1455,
+    "available": 1449,
+    "ms_sum": 1735235,
+    "ms_n": 1449,
     "first": 1793454415
    },
    "incident": null
@@ -119,8 +119,8 @@
    "url": "https://cats.ridgwell.family/",
    "status": "up",
    "code": 200,
-   "ms": 1359,
-   "checked_at": 1798653249,
+   "ms": 724,
+   "checked_at": 1798658465,
    "last_change": {
     "at": 1798474662,
     "from": "down",
@@ -128,23 +128,23 @@
    },
    "uptime": {
     "24h": 100.0,
-    "7d": 99.476,
+    "7d": 99.479,
     "30d": 99.537,
-    "90d": 99.724,
-    "all": 99.724
+    "90d": 99.725,
+    "all": 99.725
    },
    "avg_ms": {
-    "24h": 608,
+    "24h": 613,
     "7d": 618,
     "30d": 795,
     "90d": 658,
     "all": 658
    },
    "totals": {
-    "checks": 1454,
-    "available": 1450,
-    "ms_sum": 954529,
-    "ms_n": 1450,
+    "checks": 1455,
+    "available": 1451,
+    "ms_sum": 955253,
+    "ms_n": 1451,
     "first": 1793454415
    },
    "incident": null
@@ -155,8 +155,8 @@
    "url": "https://archives.ridgwell.network/",
    "status": "up",
    "code": 200,
-   "ms": 677,
-   "checked_at": 1798653249,
+   "ms": 877,
+   "checked_at": 1798658465,
    "last_change": {
     "at": 1798474662,
     "from": "down",
@@ -164,23 +164,23 @@
    },
    "uptime": {
     "24h": 100.0,
-    "7d": 99.476,
+    "7d": 99.479,
     "30d": 99.537,
     "90d": 99.655,
     "all": 99.655
    },
    "avg_ms": {
-    "24h": 686,
-    "7d": 741,
+    "24h": 693,
+    "7d": 742,
     "30d": 707,
     "90d": 765,
     "all": 765
    },
    "totals": {
-    "checks": 1450,
-    "available": 1445,
-    "ms_sum": 1104730,
-    "ms_n": 1445,
+    "checks": 1451,
+    "available": 1446,
+    "ms_sum": 1105607,
+    "ms_n": 1446,
     "first": 1793469466
    },
    "incident": null
@@ -191,8 +191,8 @@
    "url": "https://projects.ridgwell.family/",
    "status": "up",
    "code": 200,
-   "ms": 496,
-   "checked_at": 1798653249,
+   "ms": 213,
+   "checked_at": 1798658465,
    "last_change": {
     "at": 1794076670,
     "from": null,
@@ -206,17 +206,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 252,
+    "24h": 250,
     "7d": 236,
     "30d": 253,
     "90d": 268,
     "all": 268
    },
    "totals": {
-    "checks": 1284,
-    "available": 1284,
-    "ms_sum": 343860,
-    "ms_n": 1284,
+    "checks": 1285,
+    "available": 1285,
+    "ms_sum": 344073,
+    "ms_n": 1285,
     "first": 1794076670
    },
    "incident": null
@@ -227,8 +227,8 @@
    "url": "https://social.ridgwell.family/",
    "status": "up",
    "code": 200,
-   "ms": 675,
-   "checked_at": 1798653249,
+   "ms": 745,
+   "checked_at": 1798658465,
    "last_change": {
     "at": 1795996556,
     "from": "down",
@@ -238,21 +238,21 @@
     "24h": 100.0,
     "7d": 100.0,
     "30d": 100.0,
-    "90d": 69.314,
-    "all": 69.314
+    "90d": 69.338,
+    "all": 69.338
    },
    "avg_ms": {
-    "24h": 585,
-    "7d": 588,
+    "24h": 591,
+    "7d": 589,
     "30d": 612,
     "90d": 619,
     "all": 619
    },
    "totals": {
-    "checks": 1284,
-    "available": 890,
-    "ms_sum": 550875,
-    "ms_n": 890,
+    "checks": 1285,
+    "available": 891,
+    "ms_sum": 551620,
+    "ms_n": 891,
     "first": 1794076670
    },
    "incident": null
@@ -263,8 +263,8 @@
    "url": "https://global.media.ridgwell.family/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 447,
-   "checked_at": 1798653249,
+   "ms": 648,
+   "checked_at": 1798658465,
    "last_change": {
     "at": 1793454415,
     "from": null,
@@ -278,17 +278,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 367,
-    "7d": 320,
+    "24h": 378,
+    "7d": 322,
     "30d": 340,
     "90d": 369,
     "all": 369
    },
    "totals": {
-    "checks": 1496,
-    "available": 1496,
-    "ms_sum": 551808,
-    "ms_n": 1496,
+    "checks": 1497,
+    "available": 1497,
+    "ms_sum": 552456,
+    "ms_n": 1497,
     "first": 1793454415
    },
    "incident": null
@@ -296,7 +296,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 24,
-  "every": 3041
+  "checks": 25,
+  "every": 3132
  }
 }
