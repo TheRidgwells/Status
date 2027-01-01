@@ -1,3 +1,4 @@
 {"monitor":"ridgwell-family-media","month":"2027-01","fields":["t","status","code","ms"],"checks":[
-[1798761713,"up",200,493]
+[1798761713,"up",200,493],
+[1798762014,"up",200,67]
 ]}

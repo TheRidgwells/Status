@@ -1,3 +1,4 @@
 {"monitor":"the-ridgwell-family","month":"2027-01","fields":["t","status","code","ms"],"checks":[
-[1798761713,"up",200,682]
+[1798761713,"up",200,682],
+[1798762014,"up",200,1190]
 ]}
